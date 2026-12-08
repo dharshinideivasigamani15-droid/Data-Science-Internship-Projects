@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Quantity,Price,Region
+101,Laptop,Electronics,2,50000,South
+102,Mobile,Electronics,3,15000,North
+103,Chair,Furniture,5,2000,East
+104,Table,Furniture,2,5000,West
+105,Headphones,Electronics,4,1500,South
+106,Keyboard,Accessories,6,800,North
+107,Mouse,Accessories,5,500,East
+108,Monitor,Electronics,2,12000,West
+109,Sofa,Furniture,1,18000,South
+110,Printer,Electronics,2,9000,North
